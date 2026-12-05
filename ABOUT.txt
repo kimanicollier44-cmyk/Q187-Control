@@ -1,0 +1,1 @@
+Q187-Control by Darion Kellar: the fleet registry for the Q187 family: all 51 engines plus Repo-DivisionX with division totals, cycle receipts, recorded GitHub heads, and Docker publish status, seeded from the family's own build reports and verified local runs, with list, show, and status modes Offline. Deterministic. Receipt-checked. Docker-ready.
